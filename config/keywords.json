@@ -1,0 +1,9 @@
+{
+  "keywords": ["企业AI落地", "AI商业化", "AI转型", "AI应用案例", "大模型落地", "AI赋能企业"],
+  "platforms": ["bilibili", "douyin", "kuaishou"],
+  "max_videos_per_keyword": 5,
+  "min_views": 10000,
+  "date_range_days": 7,
+  "download_quality": "best[height<=720]",
+  "output_dir": "/workspace/data/raw_videos"
+}

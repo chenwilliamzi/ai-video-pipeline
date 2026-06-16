@@ -1,0 +1,36 @@
+{
+  "targets": [
+    {
+      "platform": "douyin",
+      "enabled": true,
+      "max_duration": 300,
+      "aspect_ratio": "9:16",
+      "max_size_mb": 4000,
+      "tags": ["AI落地", "企业AI", "人工智能", "数字化转型", "大模型应用"]
+    },
+    {
+      "platform": "bilibili",
+      "enabled": true,
+      "max_duration": 600,
+      "aspect_ratio": "16:9",
+      "max_size_mb": 8000,
+      "tags": ["AI落地", "企业AI", "人工智能", "大模型", "AI应用"]
+    },
+    {
+      "platform": "xiaohongshu",
+      "enabled": true,
+      "max_duration": 300,
+      "aspect_ratio": "9:16",
+      "max_size_mb": 5000,
+      "tags": ["AI落地", "企业AI", "人工智能", "数字化转型"]
+    },
+    {
+      "platform": "kuaishou",
+      "enabled": true,
+      "max_duration": 600,
+      "aspect_ratio": "9:16",
+      "max_size_mb": 4000,
+      "tags": ["AI落地", "企业AI", "人工智能", "大模型应用"]
+    }
+  ]
+}

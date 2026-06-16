@@ -1,0 +1,25 @@
+# 数据文件
+data/raw_videos/
+data/processed/
+data/output/
+data/archive/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 环境变量（含API Key，不要提交）
+config/.env
+
+# 社交发布工具（太大，用户自己下载）
+tools/social-auto-upload/
+
+# 打包文件
+*.tar.gz
+
+# 系统文件
+.DS_Store
+Thumbs.db

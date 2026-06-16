@@ -1,0 +1,39 @@
+{
+  "pipeline_name": "企业AI落地短视频自动化",
+  "version": "1.0.0",
+  "collect": {
+    "enabled": true,
+    "keywords_file": "/workspace/config/keywords.json"
+  },
+  "extract": {
+    "enabled": true,
+    "asr_engine": "whisper",
+    "whisper_model": "large-v3"
+  },
+  "rewrite": {
+    "enabled": true,
+    "style": "conversational",
+    "llm_provider": "deepseek"
+  },
+  "scene_generate": {
+    "enabled": true,
+    "generate_images": true,
+    "scenes_per_minute": 10
+  },
+  "video_generate": {
+    "enabled": true,
+    "video_model": "MiniMax-Hailuo-2.3",
+    "resolution": "1080P",
+    "segment_duration": 6,
+    "tts_voice": "male-qn-qingse",
+    "bgm_style": "tech corporate ambient",
+    "aspect_ratio": "9:16"
+  },
+  "publish": {
+    "enabled": true,
+    "mode": "review",
+    "targets": ["douyin", "bilibili", "xiaohongshu", "kuaishou"]
+  },
+  "data_dir": "/workspace/data",
+  "log_dir": "/workspace/logs"
+}
